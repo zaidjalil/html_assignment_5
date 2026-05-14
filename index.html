@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    table {
+      /* border-collapse:separate; */     /* it is default */
+
+      /* border-collapse: collapse; */    /* it is use for border to so they dont leave space between them */
+      /* border: spacing 5px; */
+      
+        border: #777 solid 2px;
+      }
+      th, td {
+          border: 1px solid black;
+          padding: 4px 8px;
+          text-align: left;
+      }
+  </style>
+</head>
+<body>
+  <h1>
+    Employee Information
+  </h1>
+  <table>
+    <thead>
+      <tr>
+        <th>Employee ID and Name</th>
+        <th>Position</th>
+        <th>Department</th>
+        <th>Salary</th>
+        <th>Joining Date</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>001 - John Doe</td>
+        <td>Manager</td>
+        <td>Sales</td>
+        <td>$70,000</td>
+        <td>2022-01-20</td>  
+      </tr>
+      <tr>
+        <td>002 - Jane Smith</td>
+        <td>Analyst</td>
+        <td rowspan="2">IT</td>  <!-- rowspan="2" tells the browser, "Make this single cell take up the height of 2 rows or take to block space." -->
+        <td>$80,000</td>
+        <td>2022-05-15</td>
+      </tr>
+      <tr>
+        <td>003 - Michael Johnson</td>
+        <td>Developer</td>
+        <td>$90,000</td>
+        <td>2022-03-10</td>
+      </tr>
+      <tr>
+        <td colspan="3">Total Employees</td>  <!-- How it works: colspan="3" tells the browser, "Make this single cell take up the width of 3 columns." -->
+        <td colspan="2">3</td>
+      </tr>
+      <tr>
+        <td colspan="3">Average Salary</td>
+        <td >$56,666.67</td>
+        <td></td>
+      </tr>
+
+    </tbody>
+  </table>
+</body>
+</html>
